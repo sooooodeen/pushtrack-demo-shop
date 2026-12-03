@@ -1,0 +1,11 @@
+{
+  "name": "pushtrack-demo-shop",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A small sample shop for demonstrating PushTrack's live previews on Vercel.",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node build.js && npx --yes serve dist"
+  },
+  "engines": { "node": ">=18" }
+}

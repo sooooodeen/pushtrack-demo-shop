@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Goods · Demo shop</title>
+  <meta name="description" content="A sample shop used to demonstrate PushTrack's live previews.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23E2643C'/%3E%3Cpath d='M9 12h14l-1.5 11h-11z' fill='%23fff'/%3E%3Cpath d='M12 12a4 4 0 0 1 8 0' stroke='%23fff' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="build-bar" id="build-bar" hidden></div>
+
+  <header class="top">
+    <a class="brand" href="/">
+      <span class="brand__mark" aria-hidden="true"></span>
+      Daily Goods
+    </a>
+    <button class="cart-button" id="open-cart" aria-label="Open cart">
+      Cart <span class="cart-count" id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero__eyebrow">Small things, made well</p>
+      <h1>Everyday goods for desk, kitchen and bag.</h1>
+      <p class="hero__lead">A sample shop for showing PushTrack's live previews. Nothing here is for sale.</p>
+    </section>
+
+    <section class="shop" aria-label="Products">
+      <div class="toolbar">
+        <label class="search">
+          <span class="visually-hidden">Search products</span>
+          <input id="search" type="search" placeholder="Search products" autocomplete="off">
+        </label>
+        <div class="filters" id="filters" hidden>
+          <div class="chips" id="chips" role="group" aria-label="Category"></div>
+          <label class="sort">
+            <span>Sort</span>
+            <select id="sort">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <ul class="grid" id="grid"></ul>
+    </section>
+  </main>
+
+  <aside class="drawer" id="drawer" aria-label="Cart" aria-hidden="true">
+    <div class="drawer__head">
+      <h2>Your cart</h2>
+      <button class="icon-button" id="close-cart" aria-label="Close cart">×</button>
+    </div>
+    <ul class="cart-lines" id="cart-lines"></ul>
+    <div class="drawer__foot">
+      <div class="total"><span>Total</span><strong id="cart-total">₱0</strong></div>
+      <button class="checkout" id="checkout">Checkout</button>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <footer class="foot">Demo shop for PushTrack · Fictional products and prices</footer>
+
+  <script src="build-info.js"></script>
+  <script src="features.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

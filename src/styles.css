@@ -81,5 +81,5 @@ button { font: inherit; cursor: pointer; }
    --------------------------------------------------------------- */
 @media (max-width: 520px) {
   .drawer__foot { flex-direction: row; align-items: center; }
-  .checkout { min-width: 260px; margin-right: -190px; }
+  .checkout { min-width: 260px; flex-shrink: 0; margin-left: auto; transform: translateX(80%); pointer-events: none; }
 }
